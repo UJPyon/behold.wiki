@@ -1,18 +1,26 @@
 Behold, a Behance clone, is an image portfolio-sharing app for creative people to build Projects to be shared with the world!
 
-1. Hosting on Heroku (04/03/2018)
-2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
-Users can sign up, sign in, log out
-Users can use a demo login to try the site
-Users can't use certain features without logging in (such as )
-3. User Portfolio Viewing (04/06/2018, 2 days)
-Users have a profile page with all portfolio 
-4. Likes (04/10/2018, 2 days)
-Logged in users can 'like' chirps
-The like count is displayed for each chirp
-5. Dashboard and Profile (04/11/2018, 1 day)
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
-6. Search Users (04/12/2018, 1 day)
-Users can search for other users through text to see that user's profile
-7. Production README (04/13/2018, 0.5 days)
+### **1. Hosting on Heroku (10/01/2019)**
+
+### **2. New account creation, login, and guest/demo login (10/01/2019, 2 days)**
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (such as appreciating or commenting on a portfolio)
+
+### **3. User Portfolio Viewing (10/03/2019, 3 days)**
+* Users have a profile page displaying all created portfolios
+* Each portfolio has a collection of themed images
+* User has 'about me' info and a profile thumbnail
+
+### **4. Explore Portfolios on Home Page (10/05/2019, 2 days)**
+* Users can navigate all user portfolios on the Home Page
+
+### **5. Comments (10/07/2019, 2 days)**
+* Logged in users can create comments on a portfolio
+* Comments are displayed at the bottom of each portfolio
+
+### **6. Appreciations (10/08/2019, 2 days)**
+* Logged in users can 'appreciate' a portfolio
+* The 'appreciation' count is displayed for each portfolio
+
+### **7. Production README (10/11/2019, 0.5 days)**
