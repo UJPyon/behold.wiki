@@ -18,6 +18,8 @@
 | column name 	| data type 	| details                    	|
 |-------------	|-----------	|----------------------------	|
 | id          	| integer   	| not null, primary key      	|
+| title       	| string   	| not null     	                |
+| description  	| string   	| not null     	                |
 | artist_id    	| integer    	| not null, indexed, unique  	|
 | views    	| integer    	| not null, default: [0]  	|
 | created_at  	| datetime  	| not null                   	|
