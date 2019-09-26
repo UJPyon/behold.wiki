@@ -58,10 +58,11 @@
 | column name    	| data type 	| details                   	|
 |----------------	|-----------	|---------------------------	|
 | id             	| integer   	| not null, primary key     	|
-| portfolio_id   	| integer   	| not null, indexed, unique 	|
-| appreciator_id 	| string    	| not null, indexed, unique 	|
+| portfolio_id   	| integer   	| not null, indexed	        |
+| appreciator_id 	| integer    	| not null, indexed 	        |
 | created_at     	| datetime  	| not null                  	|
 | updated_at     	| datetime  	| not null                  	|
 
-* index on `portfolio_id, unique: true`
-* index on `appreciator_id, unique: true`
+* index on `portfolio_id`
+* index on `appreciator_id`
+* index on `appreciations, [portfolio_id, appreciator_id], unique: true`
