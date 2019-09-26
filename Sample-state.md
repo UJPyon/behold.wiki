@@ -144,8 +144,8 @@
         },
         errors: {
             login: ["Incorrect username/password combination", "Password is too short"],
-                comments: ["You must be logged in to comment"],
-                    likes: ["You must be logged in to give an appreciation"],
+            comments: ["You must be logged in to comment"],
+            appreciations: ["You must be logged in to give an appreciation"],
     },
         session: { currentUserId: 1 }
     }
