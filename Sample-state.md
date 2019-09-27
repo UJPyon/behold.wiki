@@ -6,7 +6,7 @@
                 id: 1,
                 username: "Jae Pyon",
                 email: "ujpyon@gmail.com",
-                portfolioIds: [1, 2, 3, 4],
+                projectIds: [1, 2, 3, 4],
                 imageIds: [],
                 appreciationIds: [],
             },
@@ -14,7 +14,7 @@
                 id: 2,
                 username: "Sol Oak",
                 email: "soloak@gmail.com",
-                portfolioIds: [6, 8],
+                projectIds: [6, 8],
                 imageIds: [],
                 appreciationIds: [1],
             },
@@ -22,7 +22,7 @@
                 id: 3,
                 username: "Shawn Choi",
                 email: "schoi@gmail.com",
-                portfolioIds: [5],
+                projectIds: [5],
                 imageIds: [],
                 appreciationIds: [2],
             },
@@ -30,17 +30,17 @@
                 id: 4,
                 username: "Luthor Yi",
                 email: "luthoryi@gmail.com",
-                portfolioIds: [],
+                projectIds: [],
                 imageIds: [],
                 appreciationIds: [],
             },
         },
-        portfolios: {
+        projects: {
             1: {
                 id: 1,
                 artistId: 1,
                 title: "Illustrations: People of ODA",
-                description: "Illustrations depicting the people of the company. Thought I would share it as a collection of portfolio drawings to share with you all!",
+                description: "This is an illustrations project I started through sketching classmates. Thought I would share it with y'all!",
                 imageIds: [1,2],
                 commentIds: [1,2,3,4,5],
                 views: 150,
@@ -60,7 +60,7 @@
                 id: 3,
                 artistId: 1,
                 title: "2019 Summer Sketches",
-                description: "Here's a portfolio of sketches done during this summer, hope you enjoy!",
+                description: "Here's a portfolio of sketches done during this summer's illustration class, hope you enjoy!",
                 imageIds: [4],
                 commentIds: [],
                 views: 129,
@@ -69,8 +69,8 @@
             4: {
                 id: 4,
                 artistId: 1,
-                title: "OMA / INTERIOR DESIGN - THE FUTURE OF COMFORT",
-                description: "OMA is proud to present the latest in interior design. Our designs focus on fostering dialogue between people in a public setting through organization of furniture.",
+                title: "Advanced Design: Design for Westbrook Middle School",
+                description: "This is my proposal for the design of Westbrook Middle School in Paramus, NJ. The design features a unique organization of spaces that allow students to have specified spaces to congregate as well as quiet time for classes to be held. Feedback is welcome.",
                 imageIds: [5],
                 commentIds: [],
                 views: 1534,
@@ -82,25 +82,25 @@
             1: {
                 id: 1,
                 authorId: 2,
-                portfolioId: 1,
+                projectId: 1,
                 body: "Awesome illustrations! They came out amazing!",
             }
             2: {
                 id: 2,
                 authorId: 3,
-                portfolioId: 1,
+                projectId: 1,
                 body: "Keep up the great work.",
             }
             3: {
                 id: 3,
                 authorId: 4,
-                portfolioId: 1,
+                projectId: 1,
                 body: "What kind of tablet do you use to create these?",
             }
             4: {
                 id: 4,
                 authorId: 1,
-                portfolioId: 1,
+                projectId: 1,
                 body: "Thanks! I used a Huion tablet for all of them, using mostly Adobe Illustrator.",
             }
         }
@@ -130,12 +130,12 @@
             1: {
                 id: 1,
                 appreciatorId: 2,
-                portfolioId: 1,
+                projectId: 1,
             },
             2: {
                 id: 2,
                 appreciatorId: 3,
-                portfolioId: 1
+                projectId: 1
             },
 
         }
