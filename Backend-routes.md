@@ -12,16 +12,16 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### `portfolios`
-* `GET /api/portfolios` - returns all portfolios
-* `SHOW /api/portfolios/:id` - returns a specific portfolio
-* `POST /api/portfolios/:id` - creates a new portfolio
-* `PATCH /api/portfolios/:id` - edit a portfolio
+### `projects`
+* `GET /api/projects` - returns all projects
+* `SHOW /api/projects/:id` - returns a specific projects
+* `POST /api/projects/:id` - creates a new projects
+* `PATCH /api/projects/:id` - edit a projects
 
 ### `comments`
-* `POST /api/portfolios/:portfolio_id/comments` - posts a comment to a portfolio
-* `DELETE /api/portfolios/:portfolio_id/comments` - removes a comment from a portfolio
+* `POST /api/projects/:project_id/comments` - posts a comment to a project
+* `DELETE /api/projects/:project_id/comments` - removes a comment from a project
 
 ### `appreciations`
-* `POST /api/portfolios/:portfolio_id/appreciations` - appreciate a portfolio
-* `DELETE /api/portfolios/:portfolio_id/appreciations` - remove appreciation of a portfolio
+* `POST /api/projects/:projects_id/appreciations` - appreciate a project
+* `DELETE /api/projects/:projects_id/appreciations` - remove appreciation of a project
