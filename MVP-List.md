@@ -1,4 +1,4 @@
-Behold, a Behance clone, is an image portfolio-sharing app for creative people to build Projects to be shared with the world!
+Behold, a Behance clone, is an image portfolio-sharing app for students & graduates share their portfolio projects to be shared with the world!
 
 ### **1. Hosting on Heroku (10/01/2019)**
 
