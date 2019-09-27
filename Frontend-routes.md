@@ -18,15 +18,15 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * /home
   * HomeComponent 
-    * PortfolioIndex 
+    * ProjectIndex 
     * SearchForm
 * /search
     * SearchForm
 * /user/:id
   * UserShow
-    * PortfolioIndex
-      * PortfolioIndexItem
-* /portfolios/:id
+    * ProjectIndex
+      * ProjectIndexItem
+* /projects/:id
   * ArtworkIndex
     * ArtworkItem
   * CommentsIndex
