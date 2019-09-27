@@ -57,6 +57,8 @@
 * index on `author_id, unique: true`
 * index on `project_id`
 
+# Joins Tables;
+
 ## Appreciations
 | column name    	| data type 	| details                   	|
 |----------------	|-----------	|---------------------------	|
