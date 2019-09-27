@@ -26,3 +26,8 @@ Behold, a Behance clone, is an image portfolio-sharing app for students & gradua
 * The 'appreciation' count is displayed for each portfolio
 
 ### **7. Production README (10/11/2019, 0.5 days)**
+
+### **BONUS 1: Create New Portfolio**
+* Logged in users can create a new portfolio
+* A new portfolio should allow the user to upload images
+* Adds portfolio to list of the user's portfolios on user's profile page
