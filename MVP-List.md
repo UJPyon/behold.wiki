@@ -9,11 +9,13 @@ Behold, a Behance clone, is an image portfolio-sharing app for students & gradua
 
 ### **3. User Portfolio Viewing (10/03/2019, 3 days)**
 * Users have a profile page displaying all created portfolios
+* User has 'about me' info and a profile thumbnail on the profile page
 * Each portfolio has a collection of themed images
-* User has 'about me' info and a profile thumbnail
+* Each portfolio displays its title, description, thumbnail, and user information (name, user avatar)
 
 ### **4. Explore Portfolios on Home Page (10/06/2019, 2 days)**
-* Users can navigate all user portfolios on the Home Page
+* Users can navigate & view all individual user portfolios on the Home Page
+* Home page has proper, complete styling & organization of portfolios
 
 ### **5. Comments (10/08/2019, 2 days)**
 * Logged in users can create comments on a portfolio
