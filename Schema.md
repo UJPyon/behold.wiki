@@ -16,7 +16,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Portfolios
+## Projects
 | column name 	| data type 	| details                    	|
 |-------------	|-----------	|----------------------------	|
 | id          	| integer   	| not null, primary key      	|
@@ -35,13 +35,13 @@
 |-------------	|-----------	|----------------------------	|
 | id          	| integer   	| not null, primary key      	|
 | artist_id    	| integer    	| not null, indexed, unique  	|
-| portfolio_id	| integer    	| not null, indexed, unique  	|
+| project_id	| integer    	| not null, indexed, unique  	|
 | url         	| string    	| not null, indexed, unique  	|
 | created_at  	| datetime  	| not null                   	|
 | updated_at  	| datetime  	| not null                   	|
 
 * index on `artist_id, unique: true`
-* index on `portfolio_id, unique: true`
+* index on `project_id, unique: true`
 * index on `url, unique: true`
 
 ## Comments
@@ -50,22 +50,22 @@
 | id           	| integer   	| not null, primary key     	|
 | author_id    	| integer   	| not null, indexed, unique 	|
 | body         	| string    	| not null                  	|
-| portfolio_id 	| integer   	| not null, indexed         	|
+| project_id 	| integer   	| not null, indexed         	|
 | created_at   	| datetime  	| not null                  	|
 | updated_at   	| datetime  	| not null                  	|
 
 * index on `author_id, unique: true`
-* index on `portfolio_id`
+* index on `project_id`
 
 ## Appreciations
 | column name    	| data type 	| details                   	|
 |----------------	|-----------	|---------------------------	|
 | id             	| integer   	| not null, primary key     	|
-| portfolio_id   	| integer   	| not null, indexed	        |
+| project_id    	| integer   	| not null, indexed	        |
 | appreciator_id 	| integer    	| not null, indexed 	        |
 | created_at     	| datetime  	| not null                  	|
 | updated_at     	| datetime  	| not null                  	|
 
-* index on `portfolio_id`
+* index on `project_id`
 * index on `appreciator_id`
-* index on `appreciations, [portfolio_id, appreciator_id], unique: true`
+* index on `appreciations, [project_id, appreciator_id], unique: true`
