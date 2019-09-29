@@ -19,9 +19,6 @@ The following routes, defined in App, will render components between NavBar and 
 * /home
   * HomeComponent 
     * ProjectIndex 
-    * SearchForm
-* /search
-    * SearchForm
 * /user/:id
   * UserShow
     * ProjectIndex
