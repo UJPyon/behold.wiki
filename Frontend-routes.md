@@ -4,9 +4,9 @@ The components are organized as follows:
 
 * Root
   * App
-    * NavBar
+    * NavBar (except for splash page)
     * (main component goes here)
-    * Footer
+    * Footer (except for splash page)
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
