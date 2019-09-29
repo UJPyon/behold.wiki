@@ -15,7 +15,7 @@
 
 ### `projects`
 * `GET /api/projects` - returns all projects
-* `GET /api/projects/:id` - returns a specific projects
+* `GET /api/projects/:id` - returns a specific project
 
 ### `comments`
 * `POST /api/projects/:project_id/comments` - posts a comment to a project
