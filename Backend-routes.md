@@ -5,8 +5,9 @@
 
 ## API Endpoints
 ### `users`
-* `SHOW /api/users/:id` - returns the user's information and portfolios
+* `GET /api/users/:id` - returns the user's information and portfolios
 * `POST /api/users` - sign up
+* `PATCH /api/users/:id` - users can edit their profiles
 
 ### `session`
 * `POST /api/session` - log in
@@ -14,9 +15,7 @@
 
 ### `projects`
 * `GET /api/projects` - returns all projects
-* `SHOW /api/projects/:id` - returns a specific projects
-* `POST /api/projects/:id` - creates a new projects
-* `PATCH /api/projects/:id` - edit a projects
+* `GET /api/projects/:id` - returns a specific projects
 
 ### `comments`
 * `POST /api/projects/:project_id/comments` - posts a comment to a project
