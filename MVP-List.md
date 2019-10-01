@@ -35,4 +35,4 @@ Behold, a Behance clone, is an image project-sharing app for students & graduate
 ### **BONUS 2: Create New Project**
 * Logged in users can create a new portfolio
 * A new project should allow the user to upload images
-* Adds project to list of the user's portfolios on user's profile page
+* Adds project to list of the user's projects on user's profile page
