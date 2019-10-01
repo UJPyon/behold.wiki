@@ -12,13 +12,12 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /
   * Splash
+  * HomeComponent
+    * ProjectIndex
 * /login
   * SessionForm
 * /signup
   * SessionForm
-* /home
-  * HomeComponent 
-    * ProjectIndex 
 * /user/:id
   * UserShow
     * ProjectIndex
