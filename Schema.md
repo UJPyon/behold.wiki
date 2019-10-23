@@ -40,6 +40,15 @@
 * index on `author_id, unique: true`
 * index on `project_id`
 
+## Categories
+| column name    	| data type 	| details                   	|
+|----------------	|-----------	|---------------------------	|
+| id             	| integer   	| not null, primary key     	|
+| name   	        | string   	| not null	                |
+| created_at     	| datetime  	| not null                  	|
+| updated_at     	| datetime  	| not null                  	|
+
+
 # Joins Tables
 
 ## Appreciations
@@ -54,3 +63,12 @@
 * index on `project_id`
 * index on `appreciator_id`
 * index on `appreciations, [project_id, appreciator_id], unique: true`
+
+## Category_projects
+| column name    	| data type 	| details                   	|
+|----------------	|-----------	|---------------------------	|
+| id             	| integer   	| not null, primary key     	|
+| category_id  	        | integer   	| not null	                |
+| project_id      	| integer    	| not null	                |
+| created_at     	| datetime  	| not null                  	|
+| updated_at     	| datetime  	| not null                  	|
